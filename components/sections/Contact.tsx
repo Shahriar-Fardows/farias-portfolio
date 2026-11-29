@@ -55,7 +55,7 @@ export function Contact() {
                   </span>
                   <span className="min-w-0">
                     <span className="block text-[13.33px] text-ink-3">{label}</span>
-                    <span className="block break-all text-[16px] font-bold">{value}</span>
+                    <span className="block text-[14.5px] font-bold [overflow-wrap:anywhere] sm:text-[16px]">{value}</span>
                   </span>
                 </>
               );
@@ -65,7 +65,7 @@ export function Contact() {
                     <a
                       href={href}
                       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                      className="group flex items-center gap-4 rounded-[var(--r-xs)] py-3.5"
+                      className="group flex items-center gap-3 rounded-[var(--r-xs)] py-3.5 sm:gap-4"
                     >
                       {inner}
                       <LuArrowRight
@@ -74,7 +74,7 @@ export function Contact() {
                       />
                     </a>
                   ) : (
-                    <div className="flex items-center gap-4 py-3.5">{inner}</div>
+                    <div className="flex items-center gap-3 py-3.5 sm:gap-4">{inner}</div>
                   )}
                 </li>
               );

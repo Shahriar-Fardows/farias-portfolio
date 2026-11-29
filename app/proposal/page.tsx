@@ -8,7 +8,6 @@ import { ScrubScope } from "@/components/motion/ScrubScope";
 import { ProposalBlock } from "@/components/proposal/ProposalBlock";
 import { Contact } from "@/components/sections/Contact";
 import { ProposalToc } from "@/components/proposal/ProposalToc";
-import { Placeholder } from "@/components/ui/Placeholder";
 
 export const metadata: Metadata = {
   title: `Business Proposal — ${proposalMeta.title}`,
@@ -21,8 +20,6 @@ export default function ProposalPage() {
   const meta = [
     { label: "Prepared by", value: proposalMeta.author },
     { label: "Programme", value: proposalMeta.programme },
-    { label: "Course", value: proposalMeta.course, placeholder: true },
-    { label: "Submitted to", value: proposalMeta.teacher, placeholder: true },
     { label: "Date", value: proposalMeta.date },
   ];
 
@@ -49,12 +46,12 @@ export default function ProposalPage() {
               {proposalMeta.subtitle}
             </p>
 
-            <dl data-reveal="fade" className="mt-12 grid gap-x-8 gap-y-5 border-t border-line pt-6 sm:grid-cols-2 lg:grid-cols-5">
+            <dl data-reveal="fade" className="mt-12 grid gap-x-8 gap-y-5 border-t border-line pt-6 sm:grid-cols-3">
               {meta.map((item) => (
                 <div key={item.label}>
                   <dt className="text-[13.33px] text-ink-3">{item.label}</dt>
                   <dd className="mt-1 flex flex-wrap items-center gap-2 text-[15.2px] font-bold">
-                    {item.placeholder ? <Placeholder label={item.value.replace(/[[\]]/g, "")} /> : item.value}
+                    {item.value}
                   </dd>
                 </div>
               ))}

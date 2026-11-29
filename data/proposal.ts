@@ -1,6 +1,6 @@
 // Business proposal: "Developing a Digital Career and Internship Portal".
 // All money figures are planning estimates in BDT, not quotes. Targets are goals, not results.
-// Blocks marked `placeholder` need Faria's own input (course details, cited statistics).
+// Blocks marked `placeholder` need Faria's own input (cited statistics).
 
 export type Block =
   | { type: "p"; text: string }
@@ -19,9 +19,6 @@ export const proposalMeta = {
   author: "Faria Rahman",
   programme: "BSc in Computer Science & Engineering, Presidency University",
   date: "November 2026",
-  // Placeholders: fill in from the assignment sheet.
-  course: "[Course code & title]",
-  teacher: "[Course teacher's name]",
 };
 
 export const keyFigures = [

@@ -19,6 +19,5 @@
 ## Phase 3 — Faria-র তথ্য বসানো
 - [ ] Technical skills নিশ্চিত (`data/profile.ts` → technicalSkills)
 - [ ] ২টা project (`projects`)
-- [ ] Course code ও teacher-এর নাম (`data/proposal.ts` → proposalMeta)
 - [ ] Problem statement-এ cited statistic
 - [ ] বড় transparent PNG photo (`public/faria-portrait.png`, এখন 422×594), GitHub URL (ঐচ্ছিক)

@@ -52,3 +52,7 @@ Reference: `F:\Shahriar\client work\jaff-media` → `/v3` (docs/design-v3.md)।
 | `app/icon.svg` | Magenta (#c60d60) rounded square-এ মোটা সাদা "F" + wordmark-এর সবুজ dot (#10c77b) — নতুন browser |
 | `app/favicon.ico` | একই design 16/32/48/64px — পুরনো browser |
 | `app/apple-icon.png` | 180px, কোণা গোল না (iOS নিজে গোল করে) |
+
+## Heading motion (2026-11-29 বদল)
+
+`data-scrub="words"` আর scroll-এ scrub হয় না: phone-এ অর্ধেক-ওঠা শব্দ কাটা/ওভারল্যাপ দেখাত। এখন heading screen-এ আসলে **একবার** ওঠে (0.8s, `once`), তারপর SplitText revert — heading সাধারণ text।

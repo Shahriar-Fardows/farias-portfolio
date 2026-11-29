@@ -45,23 +45,29 @@ export function ScrubScope({ children }: { children: React.ReactNode }) {
       const root = scope.current;
       if (!root) return;
       watchLayout();
-      const all =(kind: string) => Array.from(root.querySelectorAll<HTMLElement>(`[data-scrub="${kind}"]`));
+      const all = (kind: string) => Array.from(root.querySelectorAll<HTMLElement>(`[data-scrub="${kind}"]`));
       const entering = (trigger: Element, end = "top 45%") => ({ trigger, start: "top 96%", end, scrub });
 
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
+        // Headings are not scrubbed: tied to the scroll they could sit half-risen while being read
+        // (words clipped and overlapping, worst on phones). They play once as they come into view,
+        // then the split is undone so the heading is plain text again.
         all("words").forEach((heading) => {
           SplitText.create(heading, {
             type: "words",
             mask: "words",
             autoSplit: true,
             onSplit(self) {
-              gsap.set(self.masks, { paddingBottom: "0.12em", marginBottom: "-0.12em" });
-              return gsap.fromTo(
-                self.words,
-                { yPercent: 110, rotate: 4 },
-                { yPercent: 0, rotate: 0, stagger: 0.12, ease, scrollTrigger: entering(heading, "top 50%") },
-              );
+              gsap.set(self.masks, { paddingBottom: "0.14em", marginBottom: "-0.14em" });
+              return gsap.from(self.words, {
+                yPercent: 105,
+                duration: 0.8,
+                stagger: 0.06,
+                ease: "power3.out",
+                scrollTrigger: { trigger: heading, start: "top 88%", once: true },
+                onComplete: () => self.revert(),
+              });
             },
           });
         });
