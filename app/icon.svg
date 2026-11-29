@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Faria's mark: a heavy "F" with the wordmark's green dot, on the site's magenta. -->
+  <rect width="64" height="64" rx="15" fill="#c60d60"/>
+  <path d="M17 13h31v10H28v6h17v10H28v12H17z" fill="#f2f2f2"/>
+  <circle cx="45" cy="46" r="5.5" fill="#10c77b"/>
+</svg>

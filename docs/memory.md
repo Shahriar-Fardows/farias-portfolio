@@ -1,0 +1,19 @@
+# Memory
+
+## Current
+Build ও QA শেষ (2026-11-29)। Deploy-এর জন্য Vercel login দরকার — CLI logged in নয়।
+
+## AI-এর নিজের সিদ্ধান্ত (Faria/Shahriar-এর নয়)
+- Proposal-এর portal-এর নাম **"Shuru"** (বাংলা "শুরু") — `data/proposal.ts`-এ বদলানো যায়
+- Budget BDT-তে, মোট ৳22,00,000, সব "estimate"; objective/KPI গুলো target, ফল নয়
+- Hero photo এখন Faria-র দেওয়া transparent cutout (`faria-portrait.png`, 422×594); resume crop সরানো হয়েছে
+- Technical skills resume-এ নেই → "Placeholder · confirm" tag
+- Phone number দেখানো হয়েছে (resume-এ ছিল); বাসার ঠিকানা দেখানো হয়নি, শুধু "Dhaka, Bangladesh"
+- CGPA 2.55 দেখানো হয়েছে (resume-এ ছিল) — Faria চাইলে `education`-এ সরাতে পারেন
+- `cacheComponents` / `partialPrefetching` সরানো — static export-এর সাথে চলে না (PPR invariant error)
+- Hero heading ২ লাইন, ছোট size (Shahriar-এর অনুরোধ, 2026-11-29); পরে Jaff v3-এর block (timeline) backdrop, hero full screen; REC/blink/viewfinder সরানো (Shahriar-এর অনুরোধ)
+- HeroReveal animation শেষে SplitText revert করে — font swap-এ heading-এর শেষ অংশ কেটে যাচ্ছিল
+- Skills section contact-sheet design-এ বদলানো (Shahriar-এর অনুরোধ)
+
+## Known issues
+- Browser hidden/background হলে GSAP rAF থামে — real issue নয়
