@@ -7,7 +7,7 @@ Professional portfolio of **Faria Rahman**, CSE undergraduate at Presidency Univ
 | Route | What |
 |---|---|
 | `/` | Portfolio: about, education, technical skills, projects and experience, contact |
-| `/proposal` | Business proposal: *Shuru — Developing a Digital Career and Internship Portal* |
+| `/proposal` | Business proposal: *Developing a Digital Career and Internship Portal* |
 | `/resume` | One-page résumé with PDF download |
 
 ## Stack

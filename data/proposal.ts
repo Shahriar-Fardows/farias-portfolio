@@ -14,10 +14,8 @@ export type Block =
 export type ProposalSection = { id: string; title: string; lead: string; blocks: Block[] };
 
 export const proposalMeta = {
-  name: "Shuru",
-  meaning: "“Shuru” means “start” in Bangla — the first step of a career.",
   title: "Developing a Digital Career and Internship Portal",
-  subtitle: "A business proposal for Shuru, a portal that connects university students in Bangladesh with verified internships and entry-level jobs.",
+  subtitle: "A business proposal for a web portal that connects university students in Bangladesh with verified internships and entry-level jobs.",
   author: "Faria Rahman",
   programme: "BSc in Computer Science & Engineering, Presidency University",
   date: "November 2026",
@@ -37,11 +35,11 @@ export const proposal: ProposalSection[] = [
   {
     id: "executive-summary",
     title: "Executive summary",
-    lead: "Shuru is a web portal where university students find verified internships, employers find motivated interns, and universities track their students' placements — in one place.",
+    lead: "The Digital Career and Internship Portal is a website where university students find verified internships, employers find motivated interns, and universities track their students' placements — in one place.",
     blocks: [
       {
         type: "p",
-        text: "Today, most internship and entry-level opportunities in Bangladesh are shared through Facebook groups, notice boards and personal contacts. Students miss good openings, employers receive unsuitable applications, and universities have little record of where their students intern. Shuru brings these three groups onto one platform with verified listings, skill-based matching and simple application tracking.",
+        text: "Today, most internship and entry-level opportunities in Bangladesh are shared through Facebook groups, notice boards and personal contacts. Students miss good openings, employers receive unsuitable applications, and universities have little record of where their students intern. The portal brings these three groups onto one platform with verified listings, skill-based matching and simple application tracking.",
       },
       {
         type: "defs",
@@ -84,7 +82,7 @@ export const proposal: ProposalSection[] = [
   {
     id: "proposed-solution",
     title: "Proposed solution",
-    lead: "Shuru is one platform with three connected views: one for students, one for employers and one for universities.",
+    lead: "The portal is one platform with three connected views: one for students, one for employers and one for universities.",
     blocks: [
       {
         type: "p",
@@ -94,7 +92,7 @@ export const proposal: ProposalSection[] = [
         type: "steps",
         items: [
           { label: "01", title: "Build a profile", text: "Student signs up with a university email, fills in skills and projects, and generates a clean CV." },
-          { label: "02", title: "Get matched", text: "Shuru suggests verified roles that match the student's skills, location and availability." },
+          { label: "02", title: "Get matched", text: "The portal suggests verified roles that match the student's skills, location and availability." },
           { label: "03", title: "Apply and track", text: "One-click applications; status updates by email and SMS; interview times booked in the app." },
           { label: "04", title: "Complete and verify", text: "Employer submits an evaluation; the university confirms credit; the student gets a verified certificate on their profile." },
         ],
@@ -104,7 +102,7 @@ export const proposal: ProposalSection[] = [
   {
     id: "objectives",
     title: "Project objectives",
-    lead: "The objectives are specific and measurable, so the pilot can show whether Shuru works before it grows.",
+    lead: "The objectives are specific and measurable, so the pilot can show whether the portal works before it grows.",
     blocks: [
       {
         type: "list",
@@ -176,12 +174,12 @@ export const proposal: ProposalSection[] = [
   {
     id: "target-users",
     title: "Target users",
-    lead: "Shuru serves three groups. Students are the core; employers and universities make the platform sustainable.",
+    lead: "The portal serves three groups. Students are the core; employers and universities make the platform sustainable.",
     blocks: [
       {
         type: "table",
         caption: "Target user groups",
-        head: ["Group", "Who they are", "What they need from Shuru"],
+        head: ["Group", "Who they are", "What they need from the portal"],
         rows: [
           ["Primary", "University students (2nd year onward) and fresh graduates", "Trusted openings, a good CV, guidance, and a record of experience"],
           ["Secondary", "Employers: startups, SMEs, NGOs and larger companies", "Motivated interns, fast screening, and a pipeline of future hires"],
@@ -225,7 +223,7 @@ export const proposal: ProposalSection[] = [
   {
     id: "budget",
     title: "Required resources and estimated budget",
-    lead: "A small team can build and launch Shuru. The budget below covers the first twelve months.",
+    lead: "A small team can build and launch the portal. The budget below covers the first twelve months.",
     blocks: [
       {
         type: "table",
@@ -323,11 +321,11 @@ export const proposal: ProposalSection[] = [
   {
     id: "conclusion",
     title: "Conclusion",
-    lead: "Shuru turns a scattered, informal process into a clear path from classroom to career.",
+    lead: "The portal turns a scattered, informal process into a clear path from classroom to career.",
     blocks: [
       {
         type: "p",
-        text: "By bringing students, employers and universities onto one trusted platform, Shuru addresses the information gap, the skill mismatch and the lack of tracking that hold back young job seekers in Bangladesh. The plan is realistic: a small team, a nine-month timeline, a first-year budget of about ৳22 lakh, and a business model in which students never pay. With a successful pilot at partner universities, Shuru can grow into a national platform that helps thousands of students take their first step — their shuru — into a career.",
+        text: "By bringing students, employers and universities onto one trusted platform, the portal addresses the information gap, the skill mismatch and the lack of tracking that hold back young job seekers in Bangladesh. The plan is realistic: a small team, a nine-month timeline, a first-year budget of about ৳22 lakh, and a business model in which students never pay. With a successful pilot at partner universities, the portal can grow into a national platform that helps thousands of students take their first step into a career.",
       },
     ],
   },

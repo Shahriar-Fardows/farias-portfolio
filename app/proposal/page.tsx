@@ -43,10 +43,10 @@ export default function ProposalPage() {
               <span className="text-accent-2">Business proposal</span> / {proposalMeta.title}
             </p>
             <h1 id="proposal-heading" data-reveal="lines" className="font-heading mt-5 max-w-[16ch] text-[clamp(44px,7vw,104px)] leading-[1]">
-              Shuru: the first step from campus to career.
+              The first step from campus to career.
             </h1>
             <p data-reveal="fade" className="mt-7 max-w-[60ch] text-[17.6px] leading-[1.55] text-ink-2">
-              {proposalMeta.subtitle} <span className="text-ink-3">{proposalMeta.meaning}</span>
+              {proposalMeta.subtitle}
             </p>
 
             <dl data-reveal="fade" className="mt-12 grid gap-x-8 gap-y-5 border-t border-line pt-6 sm:grid-cols-2 lg:grid-cols-5">

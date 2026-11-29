@@ -4,7 +4,7 @@
 Build ও QA শেষ (2026-11-29)। Deploy-এর জন্য Vercel login দরকার — CLI logged in নয়।
 
 ## AI-এর নিজের সিদ্ধান্ত (Faria/Shahriar-এর নয়)
-- Proposal-এর portal-এর নাম **"Shuru"** (বাংলা "শুরু") — `data/proposal.ts`-এ বদলানো যায়
+- Proposal-এর portal-এর কোনো নাম নেই — "Shuru" নাম Shahriar-এর অনুরোধে সরানো (2026-11-29); লেখায় "the portal"
 - Budget BDT-তে, মোট ৳22,00,000, সব "estimate"; objective/KPI গুলো target, ফল নয়
 - Hero photo এখন Faria-র দেওয়া transparent cutout (`faria-portrait.png`, 422×594); resume crop সরানো হয়েছে
 - Technical skills resume-এ নেই → "Placeholder · confirm" tag

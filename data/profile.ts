@@ -137,7 +137,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Shuru — Digital Career & Internship Portal",
+    title: "Digital Career & Internship Portal",
     kind: "Business proposal",
     text: "A platform that connects university students in Bangladesh with verified internships, employers and their university's career office. Full proposal with budget, plan and business model.",
     tags: ["Business proposal", "Product planning", "EdTech"],
