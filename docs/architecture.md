@@ -15,7 +15,7 @@ components/
 ├── motion/   HeroReveal (load) · ScrubScope (scroll, data-scrub="…")
 ├── sections/ one file per portfolio section
 ├── proposal/ ProposalToc
-└── ui/       Viewfinder (brand mark) · SectionHead
+└── ui/       SectionHead
 data/
 ├── profile.ts            resume content (single source)
 └── proposal.ts           proposal content
