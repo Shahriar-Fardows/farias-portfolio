@@ -8,6 +8,7 @@
 - [x] Motion (hero reveal, scrub, education track)
 
 - [x] Résumé page (`/resume`) + এক-পাতার A4 PDF
+- [x] Proposal page-এ "Download PDF" (`public/faria-rahman-business-proposal.pdf`, A4 ১০ পাতা, 2026-11-30)
 
 ## Phase 2 — QA & deploy  ← MVP এখানে শেষ
 - [x] Desktop 1440 + 375px visual QA, 4টা design test

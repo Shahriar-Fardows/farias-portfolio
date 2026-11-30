@@ -14,6 +14,7 @@ Build ও QA শেষ (2026-11-29)। Deploy-এর জন্য Vercel login �
 - Hero heading ২ লাইন, ছোট size (Shahriar-এর অনুরোধ, 2026-11-29); পরে Jaff v3-এর block (timeline) backdrop, hero full screen; REC/blink/viewfinder সরানো (Shahriar-এর অনুরোধ)
 - HeroReveal animation শেষে SplitText revert করে — font swap-এ heading-এর শেষ অংশ কেটে যাচ্ছিল
 - Skills section contact-sheet design-এ বদলানো (Shahriar-এর অনুরোধ)
+- Proposal PDF print-এ light token + `@page proposal`; named page `[data-theme-root]`-এ — `main`-এ দিলে লুকানো footer আলাদা ফাঁকা পাতা বানায় (2026-11-30)
 
 ## Known issues
 - Browser hidden/background হলে GSAP rAF থামে — real issue নয়

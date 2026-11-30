@@ -153,6 +153,13 @@ body {
   margin: 0;
 }
 
+/* The proposal prints across several pages, so it keeps a page margin. */
+@page proposal {
+  size: A4;
+  margin: 14mm 12mm;
+  background: #ffffff;
+}
+
 @media print {
   html,
   body {
@@ -186,6 +193,53 @@ body {
 
   [data-resume-sheet] a {
     text-decoration: none;
+  }
+
+  /* Proposal (/proposal): the downloadable PDF is printed from the page itself. */
+  #top,
+  #proposal-body,
+  [aria-label="Key figures"] {
+    zoom: 0.78;
+  }
+
+  /* On the whole root, so the hidden footer after <main> does not start a page of its own. */
+  [data-theme-root]:has(#proposal-body) {
+    page: proposal;
+  }
+
+  html:has(#proposal-body) [data-theme-root] {
+    min-height: 0;
+  }
+
+  /* The site is dark; the printed proposal switches to the light surface tokens. */
+  html:has(#proposal-body) {
+    --bg: #ffffff;
+    --surface-1: #f4f4f4;
+    --surface-2: #e6e6e6;
+    --line: rgb(20 20 20 / 0.14);
+    --line-strong: rgb(20 20 20 / 0.3);
+    --ink: #141414;
+    --ink-2: rgb(20 20 20 / 0.8);
+    --ink-3: rgb(20 20 20 / 0.62);
+    --accent-2: #0a8a55;
+  }
+
+  [data-print-keep],
+  #proposal-body li,
+  #proposal-body tr,
+  #proposal-body dl > div,
+  #proposal-body .rounded-\[var\(--r-md\)\] {
+    break-inside: avoid;
+  }
+
+  [data-print-keep] {
+    break-after: avoid;
+  }
+
+  #proposal-body *,
+  [aria-label="Key figures"] * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
   }
 
   /* Fit one A4 page: slightly smaller type on the sheet. */

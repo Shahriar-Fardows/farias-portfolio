@@ -327,3 +327,6 @@ export const proposal: ProposalSection[] = [
     ],
   },
 ];
+
+// A4 PDF printed from the /proposal page's print layout (see docs/rules.md to regenerate).
+export const proposalPdf = "/faria-rahman-business-proposal.pdf";
