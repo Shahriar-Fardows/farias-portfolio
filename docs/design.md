@@ -37,8 +37,7 @@ Reference: `F:\Shahriar\client work\jaff-media` → `/v3` (docs/design-v3.md)।
 | বিষয় | সিদ্ধান্ত |
 |---|---|
 | Screen | Dark page-এ A4-ধাঁচের light sheet, magenta offset shadow; header-এ নাম + contact + magenta disc-এ portrait; main (profile, education, experience, projects) + side (skills, soft skills, languages, contests, interests) |
-| PDF | "Download PDF" = তৈরি করা file `public/faria-rahman-resume.pdf` (`download`); Ctrl+P-ও একই layout দেয়; `@media print`-এ `[data-print-hide]` (navbar, footer, toolbar, placeholder tag) লুকায়, `@page` A4 margin 0, sheet padding 12mm, `zoom: 0.84` → **এক পাতা** (Edge headless দিয়ে যাচাই) |
-| Placeholder | Technical skills screen-এ "Placeholder" tag, print-এ tag নেই — Faria নিশ্চিত না করা পর্যন্ত PDF-এ অনুমানের skill যাবে |
+| PDF | "Download PDF" = তৈরি করা file `public/faria-rahman-resume.pdf` (`download`); Ctrl+P-ও একই layout দেয়; `@media print`-এ `[data-print-hide]` (navbar, footer, toolbar) লুকায়, `@page` A4 margin 0, sheet padding 12mm, `zoom: 0.84` → **এক পাতা** (Edge headless দিয়ে যাচাই) |
 
 ## Footer ও page-এর শেষ
 

@@ -7,7 +7,6 @@ Build ও QA শেষ (2026-11-29)। Deploy-এর জন্য Vercel login �
 - Proposal-এর portal-এর কোনো নাম নেই — "Shuru" নাম Shahriar-এর অনুরোধে সরানো (2026-11-29); লেখায় "the portal"
 - Budget BDT-তে, মোট ৳22,00,000, সব "estimate"; objective/KPI গুলো target, ফল নয়
 - Hero photo এখন Faria-র দেওয়া transparent cutout (`faria-portrait.png`, 422×594); resume crop সরানো হয়েছে
-- Technical skills resume-এ নেই → "Placeholder · confirm" tag
 - Phone number দেখানো হয়েছে (resume-এ ছিল); বাসার ঠিকানা দেখানো হয়নি, শুধু "Dhaka, Bangladesh"
 - CGPA 2.55 দেখানো হয়েছে (resume-এ ছিল) — Faria চাইলে `education`-এ সরাতে পারেন
 - `cacheComponents` / `partialPrefetching` সরানো — static export-এর সাথে চলে না (PPR invariant error)

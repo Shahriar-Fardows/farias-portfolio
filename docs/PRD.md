@@ -32,7 +32,6 @@ University assignment: Faria Rahman-এর নিজের professional portfoli
 | FR-3.2 | Jaff Media v3-এর মতো design ও scroll motion |
 | FR-4.1 | Production build + live hosting, URL হাতে দেওয়া |
 
-## Placeholders (Faria দেবেন)
+## Placeholders
 
-Resume-এ নেই এমন তথ্য `[Placeholder]` tag দিয়ে চিহ্নিত — `data/profile.ts`-এ `placeholder: true`:
-technical skill list · project details · GitHub URL · high-res photo · proposal-এর cited statistics।
+সব placeholder সরানো হয়েছে (2026-11-30)। Technical skill list resume-এ ছিল না — Faria চাইলে `data/profile.ts`-এ বদলাবেন। GitHub URL খালি থাকলে link লুকানো থাকে।
