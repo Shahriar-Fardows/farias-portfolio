@@ -1,5 +1,4 @@
 import type { Block } from "@/data/proposal";
-import { Placeholder } from "@/components/ui/Placeholder";
 
 // Renders one content block of the proposal. Tables scroll sideways on phones instead of squashing.
 export function ProposalBlock({ block }: { block: Block }) {
@@ -129,14 +128,7 @@ export function ProposalBlock({ block }: { block: Block }) {
 
     case "note":
       return (
-        <p
-          className={`flex flex-col items-start gap-3 rounded-[var(--r-sm)] p-5 text-[15.2px] leading-[1.55] sm:flex-row ${
-            block.placeholder ? "border border-dashed border-accent text-ink-2" : "bg-surface-1 text-ink-3"
-          }`}
-        >
-          {block.placeholder && <Placeholder />}
-          <span>{block.text}</span>
-        </p>
+        <p className="rounded-[var(--r-sm)] bg-surface-1 p-5 text-[15.2px] leading-[1.55] text-ink-3">{block.text}</p>
       );
   }
 }

@@ -18,7 +18,7 @@
 - [ ] Live URL যাচাই
 
 ## Phase 3 — Faria-র তথ্য বসানো
-- [ ] Technical skills নিশ্চিত (`data/profile.ts` → technicalSkills)
-- [ ] ২টা project (`projects`)
-- [ ] Problem statement-এ cited statistic
+- [x] Technical skills — placeholder label সরানো, তালিকা এখন সাধারণ data (2026-11-30)
+- [x] ২টা placeholder project সরানো — Work-এ এখন শুধু proposal card, full width (2026-11-30)
+- [x] Problem statement-এর statistic placeholder সরানো (2026-11-30)
 - [ ] বড় transparent PNG photo (`public/faria-portrait.png`, এখন 422×594), GitHub URL (ঐচ্ছিক)

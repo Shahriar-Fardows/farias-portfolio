@@ -20,7 +20,6 @@ import {
 import { PrintButton } from "@/components/resume/PrintButton";
 import { ScrubScope } from "@/components/motion/ScrubScope";
 import { Contact } from "@/components/sections/Contact";
-import { Placeholder } from "@/components/ui/Placeholder";
 
 export const metadata: Metadata = {
   title: "Résumé",
@@ -57,8 +56,7 @@ export default function ResumePage() {
     },
     { label: profile.location, href: null, icon: LuMapPin, external: false },
   ];
-  const realProjects = projects.filter((project) => !project.placeholder);
-  const skillsArePlaceholder = technicalSkills.some((group) => group.placeholder);
+  const realProjects = projects;
 
   return (
     <ScrubScope>
@@ -178,11 +176,6 @@ export default function ResumePage() {
             <aside className="grid content-start gap-9 md:col-span-4 print:col-span-4 print:gap-6">
               <section>
                 <Title n="05">Technical skills</Title>
-                {skillsArePlaceholder && (
-                  <div data-print-hide className="mt-3">
-                    <Placeholder label="Placeholder · confirm" />
-                  </div>
-                )}
                 <dl className="mt-4 grid gap-3">
                   {technicalSkills.map((group) => (
                     <div key={group.title}>

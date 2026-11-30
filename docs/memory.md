@@ -15,6 +15,7 @@ Build ও QA শেষ (2026-11-29)। Deploy-এর জন্য Vercel login �
 - HeroReveal animation শেষে SplitText revert করে — font swap-এ heading-এর শেষ অংশ কেটে যাচ্ছিল
 - Skills section contact-sheet design-এ বদলানো (Shahriar-এর অনুরোধ)
 - Proposal PDF print-এ light token + `@page proposal`; named page `[data-theme-root]`-এ — `main`-এ দিলে লুকানো footer আলাদা ফাঁকা পাতা বানায় (2026-11-30)
+- সব placeholder সরানো (Shahriar-এর অনুরোধ, 2026-11-30): `components/ui/Placeholder.tsx` মোছা; technical skills resume-এ ছিল না, এখন label ছাড়া দেখানো হয়
 
 ## Known issues
 - Browser hidden/background হলে GSAP rAF থামে — real issue নয়

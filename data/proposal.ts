@@ -1,6 +1,5 @@
 // Business proposal: "Developing a Digital Career and Internship Portal".
 // All money figures are planning estimates in BDT, not quotes. Targets are goals, not results.
-// Blocks marked `placeholder` need Faria's own input (cited statistics).
 
 export type Block =
   | { type: "p"; text: string }
@@ -9,7 +8,7 @@ export type Block =
   | { type: "table"; caption: string; head: string[]; rows: string[][]; foot?: string[]; numeric?: number[] }
   | { type: "steps"; items: { label: string; title: string; text: string }[] }
   | { type: "groups"; items: { title: string; items: string[] }[] }
-  | { type: "note"; text: string; placeholder?: boolean };
+  | { type: "note"; text: string };
 
 export type ProposalSection = { id: string; title: string; lead: string; blocks: Block[] };
 
@@ -68,11 +67,6 @@ export const proposal: ProposalSection[] = [
           { term: "No guidance", text: "Many students have never written a CV or faced an interview, and career offices have limited staff to help each student." },
           { term: "No tracking", text: "Universities find it hard to record internships, verify completion, or report placement outcomes." },
         ],
-      },
-      {
-        type: "note",
-        placeholder: true,
-        text: "Add 1–2 cited statistics here to support the problem, e.g. graduate unemployment from the BBS Labour Force Survey, or a survey of students in your own department. Include the source.",
       },
     ],
   },

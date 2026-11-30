@@ -1,13 +1,12 @@
 import { LuArrowUpRight, LuTrophy } from "react-icons/lu";
 
 import { achievements, experience, projects } from "@/data/profile";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { SectionHead } from "@/components/ui/SectionHead";
 
-// Dark band. Projects first (the proposal is the featured one: a light card with a magenta offset
-// shadow; placeholders are dashed), then experience as dated rows and the two contests.
+// Dark band. The proposal first (a light card with a magenta offset shadow), then experience as
+// dated rows and the two contests.
 export function Work() {
-  const [featured, ...others] = projects;
+  const [featured] = projects;
 
   return (
     <section id="work" aria-labelledby="work-heading" className="scroll-mt-20 py-20 md:py-28">
@@ -19,7 +18,7 @@ export function Work() {
             href={featured.href}
             data-scrub="tilt"
             data-surface="light"
-            className="group flex flex-col rounded-[var(--r-md)] border-[1.5px] border-edge bg-surface-1 p-6 shadow-[4px_4px_0_0_var(--accent)] transition-[box-shadow,transform] duration-[var(--d-fast)] hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--accent)] active:translate-x-0 active:translate-y-0 active:shadow-none md:p-8 lg:col-span-7 lg:row-span-2"
+            className="group flex flex-col rounded-[var(--r-md)] border-[1.5px] border-edge bg-surface-1 p-6 shadow-[4px_4px_0_0_var(--accent)] transition-[box-shadow,transform] duration-[var(--d-fast)] hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--accent)] active:translate-x-0 active:translate-y-0 active:shadow-none md:p-10 lg:col-span-12"
           >
             <div className="flex items-center justify-between gap-4">
               <span className="font-mono text-[12px] text-ink-3">{featured.kind}</span>
@@ -39,20 +38,6 @@ export function Work() {
             <span className="mt-8 inline-flex w-fit border-b-2 border-accent pb-0.5 font-bold">Read the proposal</span>
           </a>
 
-          {others.map((project) => (
-            <article
-              key={project.title}
-              data-scrub="rise"
-              className="flex flex-col rounded-[var(--r-md)] border-[1.5px] border-dashed border-line-strong p-6 md:p-7 lg:col-span-5"
-            >
-              <div className="flex items-center justify-between gap-4">
-                <span className="font-mono text-[12px] text-ink-3">{project.kind}</span>
-                {project.placeholder && <Placeholder />}
-              </div>
-              <h3 className="font-heading mt-6 text-[24px] leading-[1.1]">{project.title}</h3>
-              <p className="mt-2 text-[15.2px] leading-[1.55] text-ink-2">{project.text}</p>
-            </article>
-          ))}
         </div>
 
         <div className="mt-20 grid gap-12 lg:grid-cols-12 lg:gap-10">

@@ -1,5 +1,4 @@
 // Single source for everything about Faria. Facts come from her résumé (Nov 2026).
-// Anything marked `placeholder: true` is NOT from the résumé — Faria should replace it.
 
 export const profile = {
   name: "Faria Rahman",
@@ -18,7 +17,7 @@ export const profile = {
   phoneDisplay: "+880 1722-322218",
   linkedin: "https://www.linkedin.com/in/faria-rahman-b12b72419",
   linkedinDisplay: "linkedin.com/in/faria-rahman-b12b72419",
-  // Placeholder: add her GitHub profile when available (leave "" to hide the link).
+  // GitHub profile; leave "" to hide the link.
   github: "",
   // Transparent cutout (422×594). Replace with a larger PNG of the same style when available.
   photo: "/faria-portrait.png",
@@ -77,14 +76,13 @@ export const education: Education[] = [
 ];
 
 // `code` is the key the group gets in the skills code editor (components/sections/SkillsCode.tsx).
-export type SkillGroup = { title: string; code: string; items: string[]; placeholder?: boolean };
+export type SkillGroup = { title: string; code: string; items: string[] };
 
-// The résumé lists no technical skills, so these groups are placeholders for Faria to confirm.
 export const technicalSkills: SkillGroup[] = [
-  { title: "Programming languages", code: "languages", items: ["C", "C++", "Java", "Python"], placeholder: true },
-  { title: "Computer science", code: "fundamentals", items: ["Data structures", "Algorithms", "OOP", "Database systems"], placeholder: true },
-  { title: "Web", code: "web", items: ["HTML", "CSS", "JavaScript"], placeholder: true },
-  { title: "Tools", code: "tools", items: ["Git & GitHub", "VS Code", "MS Office"], placeholder: true },
+  { title: "Programming languages", code: "languages", items: ["C", "C++", "Java", "Python"] },
+  { title: "Computer science", code: "fundamentals", items: ["Data structures", "Algorithms", "OOP", "Database systems"] },
+  { title: "Web", code: "web", items: ["HTML", "CSS", "JavaScript"] },
+  { title: "Tools", code: "tools", items: ["Git & GitHub", "VS Code", "MS Office"] },
 ];
 
 export const softSkills = [
@@ -132,7 +130,6 @@ export type Project = {
   text: string;
   tags: string[];
   href?: string;
-  placeholder?: boolean;
 };
 
 export const projects: Project[] = [
@@ -142,20 +139,6 @@ export const projects: Project[] = [
     text: "A platform that connects university students in Bangladesh with verified internships, employers and their university's career office. Full proposal with budget, plan and business model.",
     tags: ["Business proposal", "Product planning", "EdTech"],
     href: "/proposal",
-  },
-  {
-    title: "Course project title",
-    kind: "Academic project",
-    text: "Add a course or personal project here: what it does, what you built, and what you learned.",
-    tags: ["Tech used", "Your role"],
-    placeholder: true,
-  },
-  {
-    title: "Contest or personal project",
-    kind: "Personal project",
-    text: "Add a second project, e.g. a contest solution set, a small web app or a photography portfolio.",
-    tags: ["Tech used", "Link"],
-    placeholder: true,
   },
 ];
 

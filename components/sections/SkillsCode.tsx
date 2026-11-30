@@ -3,7 +3,6 @@
 import { useState } from "react";
 
 import type { SkillGroup } from "@/data/profile";
-import { Placeholder } from "@/components/ui/Placeholder";
 
 // Faria's skills twice: as source and as output. Left, a dark code editor with `skills.ts` — the
 // lines type themselves in as the editor scrolls up (data-scrub="type"). Right, the same data
@@ -23,7 +22,6 @@ const tone: Record<Token["kind"], string> = {
 export function SkillsCode({ groups }: { groups: SkillGroup[] }) {
   const [active, setActive] = useState<number | null>(null);
   const total = groups.reduce((sum, group) => sum + group.items.length, 0);
-  const hasPlaceholder = groups.some((group) => group.placeholder);
 
   // Source lines; `group` ties a line to its rendered row.
   const lines: { tokens: Token[]; group?: number }[] = [
@@ -56,9 +54,7 @@ export function SkillsCode({ groups }: { groups: SkillGroup[] }) {
       ],
     },
     { tokens: [] },
-    hasPlaceholder
-      ? { tokens: [{ text: "// TODO: placeholder list — Faria to confirm", kind: "comment" }] }
-      : { tokens: [{ text: `// ${total} skills and counting`, kind: "comment" }] },
+    { tokens: [{ text: `// ${total} skills and counting`, kind: "comment" }] },
   ];
 
   const activeLine = active === null ? null : lines.findIndex((line) => line.group === active) + 1;
@@ -139,7 +135,6 @@ export function SkillsCode({ groups }: { groups: SkillGroup[] }) {
           <span>
             <span className="text-accent">▸</span> output
           </span>
-          {hasPlaceholder && <Placeholder label="Placeholder · confirm" />}
         </p>
         <ol data-scrub="stagger" className="mt-4 grid gap-2">
           {groups.map((group, index) => {
